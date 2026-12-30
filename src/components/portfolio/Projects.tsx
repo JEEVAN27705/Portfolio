@@ -40,7 +40,16 @@ const projects = [
     github: "https://github.com/JEEVAN27705/virtual-fort-tour",
     demo: "https://virtualswaraj.netlify.app/",
     image: "/projects/virtual_fort_tour_1777408521932.png",
-  }
+  },
+  {
+  title: "AI-Powered Knowledge Loss Prevention System",
+  desc: "An AI-driven enterprise knowledge management platform designed to prevent organizational knowledge loss by capturing employee knowledge, tracking ongoing tasks, and enabling intelligent retrieval through a conversational AI assistant.",
+  tech: ["React", "TypeScript", "FastAPI", "Python", "PostgreSQL", "ChromaDB", "Neo4j", "Ollama"],
+  category: "AI",
+  github: "https://github.com/JEEVAN27705/BE_PROJECT_2026_2027",
+  demo: "https://be-project-2026-2027.vercel.app/",
+  image: "/projects/ai_knowledge_loss_prevention.png",
+}
 ];
 
 const filters = ["All", "AI", "Android", "Web"] as const;
